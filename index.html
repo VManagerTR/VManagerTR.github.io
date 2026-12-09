@@ -1,36 +1,230 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>Volleyball Manager</title>
-    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
-    <style id="expo-reset">
-      /* These styles make the body full-height */
-      html,
-      body {
-        height: 100%;
-      }
-      /* These styles disable body scrolling if you are using <ScrollView> */
-      body {
-        overflow: hidden;
-      }
-      /* These styles make the root element full-height */
-      #root {
-        display: flex;
-        height: 100%;
-        flex: 1;
-      }
-    </style>
-  <meta name="theme-color" content="#0C0D10">
-<link rel="icon" href="/favicon.ico"/></head>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voleybol Menajer: Kulüp Simülasyonu | Volleyball Manager: Club Sim</title>
+<meta name="description" content="Voleybol Menajer ile kendi voleybol kulübünün menajeri ol: kadronu kur, transfer pazarında pazarlık yap, maçları sayı sayı izle. Kadınlar ve erkekler için 13 lig. Android ve iPhone'da ücretsiz.">
+<link rel="canonical" href="https://vmanagertr.github.io/">
+<meta name="theme-color" content="#0A0F1E">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/img/icon-512.png" sizes="512x512">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Voleybol Menajer">
+<meta property="og:title" content="Voleybol Menajer: Kulüp Simülasyonu">
+<meta property="og:description" content="Kadronu kur, transfer yap, maçları sayı sayı izle. Kadınlar ve erkekler için 13 lig. Ücretsiz indir.">
+<meta property="og:url" content="https://vmanagertr.github.io/">
+<meta property="og:image" content="https://vmanagertr.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@VManagerTR">
+<meta name="twitter:title" content="Voleybol Menajer: Kulüp Simülasyonu">
+<meta name="twitter:description" content="Kadronu kur, transfer yap, maçları sayı sayı izle. Kadınlar ve erkekler için 13 lig.">
+<meta name="twitter:image" content="https://vmanagertr.github.io/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Volleyball Manager: Club Sim","alternateName":"Voleybol Menajer","operatingSystem":"Android, iOS","applicationCategory":"GameApplication","image":"https://vmanagertr.github.io/img/icon-512.png","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"url":"https://vmanagertr.github.io/"}</script>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="/img/icon-256.webp" width="34" height="34" alt="">Voleybol Menajer</a>
+  <ul>
+    <li><a href="#ozellikler" data-en="Features">Özellikler</a></li>
+    <li><a href="#ekranlar" data-en="Screenshots">Ekran görüntüleri</a></li>
+    <li><a href="#ligler" data-en="Leagues">Ligler</a></li>
+    <li><a href="#sss" data-en="FAQ">SSS</a></li>
+  </ul>
+  <div class="lang" role="group" aria-label="Dil / Language"><button type="button" data-l="tr" class="on">TR</button><button type="button" data-l="en">EN</button></div>
+</div></header>
 
-  <body>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/_expo/static/js/web/index-f5ab006225195c1cdf912fec18bf8b2c.js" defer></script>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <img class="app-icon" src="/img/icon-256.webp" width="92" height="92" alt="Voleybol Menajer uygulama simgesi" data-en-alt="Volleyball Manager app icon">
+    <h1>Voleybol <span>Menajer</span></h1>
+    <p class="sub-name">Volleyball Manager: Club Sim</p>
+    <p class="lead" data-en="Build your squad, haggle in the transfer market, watch every point live and take your club to the top. Women's and men's leagues, one career.">Kadronu kur, transfer pazarında pazarlık yap, her sayıyı canlı izle ve kulübünü zirveye taşı. Kadınlar ve erkekler için ligler, tek kariyer.</p>
+    <div class="btns">
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.voleybolmenajer.app" rel="noopener">
+        <svg viewBox="0 0 24 24"><path fill="#0A0F1E" d="M3.6 2.2a1.6 1.6 0 0 0-.6 1.3v17c0 .5.2.9.6 1.3L13.3 12 3.6 2.2zm10.4 8.5 2.6-2.6L5.8 2l8.2 8.7zm0 2.6L5.8 22l10.8-6.1-2.6-2.6zm3.6-1.3-3 3 3.7-2.1c.7-.4.7-1.1 0-1.5l-3.7-2.1 3 2.7z"/></svg>
+        <span><small data-en="GET IT ON">İNDİR</small><b>Google Play</b></span></a>
+      <a class="store" href="https://apps.apple.com/tr/app/volleyball-manager-club-sim/id6844449442" rel="noopener">
+        <svg viewBox="0 0 24 24"><path fill="#0A0F1E" d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.9-3.5.9s-1.800-.9-3-.8c-1.500 0-3 .9-3.800 2.300-1.600 2.800-.4 7 1.200 9.300.8 1.100 1.700 2.400 2.900 2.300 1.200 0 1.600-.8 3-.8s1.800.8 3 .7c1.300 0 2.100-1.100 2.800-2.200.9-1.300 1.200-2.500 1.300-2.600-.1 0-2.500-1-2.500-3.800zM14.200 5.800c.6-.8 1.100-1.800.9-2.800-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-.9 2.700 1 .1 2-.5 2.700-1.300z"/></svg>
+        <span><small data-en="Download on the">İndir:</small><b>App Store</b></span></a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="/img/ss2.webp" width="540" height="960" alt="Sultanlar Ligi ve Efeler Ligi takım seçimi ekranı" data-en-alt="Team selection for the Sultanlar League and Efeler League" fetchpriority="high">
+    <div class="b2"><img src="/img/ss3.webp" width="540" height="960" alt="Canlı maç ekranı" data-en-alt="Live match screen" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section class="stats"><div class="wrap">
+  <div class="stat"><b>13</b><span data-en="leagues">lig</span></div>
+  <div class="stat"><b>8</b><span data-en="languages">dil</span></div>
+  <div class="stat"><b>2</b><span data-en="women's &amp; men's careers">kadın ve erkek kariyeri</span></div>
+  <div class="stat"><b>Final <em>4</em></b><span data-en="Champions League">Şampiyonlar Ligi</span></div>
+</div></section>
+
+<span id="ozellikler"></span>
+<section class="feat"><div class="wrap">
+  <div class="txt">
+    <p class="eyebrow" data-en="Club · Squad">Kulüp · Kadro</p>
+    <h2 data-en="You're the manager">Kulübün menajeri sensin</h2>
+    <p class="lead" data-en="Pick your starting six, tune your rotation and watch young talents grow. Not every youngster becomes a superstar, so potential matters.">İlk altıyı belirlersin, rotasyonu ayarlarsın, genç yetenekleri geliştirirsin. Her genç süperstar olmaz, o yüzden potansiyel önemli.</p>
+  </div>
+  <ul>
+    <li data-en="Setter, outside hitter, middle blocker, opposite and libero: set your first six">Pasör, smaçör, orta oyuncu, pasör çaprazı ve libero: ilk 6'yı sen seç</li>
+    <li data-en="Turn young players into stars with playing time and team success">Genç oyuncuları süre ve takım başarılarıyla yıldız adayına dönüştür</li>
+    <li data-en="Show off your league and Champions League trophies in the trophy museum">Kazandığın kupaları kupa müzesinde sergile</li>
+  </ul>
+</div></section>
+
+<section class="feat rev bg2"><div class="wrap">
+  <div class="txt">
+    <p class="eyebrow" data-en="Transfers · Finances">Transfer · Finans</p>
+    <h2 data-en="Haggle. Sign. Balance the books.">Pazarlık yap, transfer et, bütçeyi dengele</h2>
+    <p class="lead" data-en="Search for players, make offers and answer the offers you receive. Fees change with age, potential and remaining contract. Summer, winter and preseason windows are open.">Oyuncu ara, teklif ver, gelen teklifleri değerlendir. Bonservisler yaşa, potansiyele ve kalan sözleşmeye göre değişir. Yaz, ara ve hazırlık dönemi pencereleri açık.</p>
+  </div>
+  <ul>
+    <li data-en="Make and receive offers, renew contracts">Teklif ver, gelen teklifleri yanıtla, sözleşme yenile</li>
+    <li data-en="Manage budget, salaries, sponsors, tickets, kits and broadcast income">Bütçe, maaş, sponsor, bilet, forma ve yayın gelirlerini yönet</li>
+    <li data-en="Rival clubs make transfers too">Rakip kulüpler de transfer yapar</li>
+  </ul>
+</div></section>
+
+<section class="feat"><div class="wrap">
+  <div class="txt">
+    <p class="eyebrow" data-en="Live match">Canlı maç</p>
+    <h2 data-en="Follow every point">Her sayıyı takip et</h2>
+    <p class="lead" data-en="Watch the match unfold with events and player ratings. Make substitutions, change the speed, or skip to the result in seconds.">Maçı olaylar ve oyuncu reytingleriyle izle. Oyuncu değiştir, hızı ayarla ya da saniyeler içinde sonuca git.</p>
+  </div>
+  <ul>
+    <li data-en="Point-by-point events and player ratings">Sayı sayı olaylar ve oyuncu reytingleri</li>
+    <li data-en="Substitutions during the match and adjustable speed">Maç içinde oyuncu değişikliği ve hız ayarı</li>
+    <li data-en="Quick result option to finish matches fast">Maçları hızlıca bitiren hızlı sonuç seçeneği</li>
+  </ul>
+</div></section>
+
+<section class="feat rev bg2"><div class="wrap">
+  <div class="txt">
+    <p class="eyebrow" data-en="Career · Europe">Kariyer · Avrupa</p>
+    <h2 data-en="Season after season">Sezon sezon zirveye</h2>
+    <p class="lead" data-en="Standings, playoffs, season awards and best players. Win your league and take on Europe in a 20-team Champions League, from the groups to the Final Four.">Puan durumu, play-off, sezon ödülleri ve en iyi oyuncular. Ligini kazan, 20 takımlık Şampiyonlar Ligi'nde gruplardan Final Four'a kadar yol al.</p>
+  </div>
+  <ul>
+    <li data-en="Separate Champions Leagues for women and men">Kadınlar ve erkekler için ayrı Şampiyonlar Ligi</li>
+    <li data-en="Club news and a multi-season career">Kulüp haberleri ve çok sezonluk kariyer</li>
+    <li data-en="Start in the lower division and climb, or play with the giants">1. Lig'den başla ve yüksel ya da devlerle oyna</li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow" data-en="And more">Ayrıca</p>
+  <h2 data-en="Made for volleyball fans">Voleybol sevenler için</h2>
+  <div class="grid">
+    <div class="card"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><h3 data-en="8 languages">8 dil</h3><p data-en="Turkish, English, Spanish, Italian, Japanese, Polish, Portuguese and Russian.">Türkçe, İngilizce, İspanyolca, İtalyanca, Japonca, Lehçe, Portekizce ve Rusça.</p></div>
+    <div class="card"><i><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.300 2.700-5.500 6-5.500s6 2.200 6 5.500M16 14.500c2.700 0 5 1.800 5 4.500"/></svg></i><h3 data-en="Women's &amp; men's leagues">Kadın ve erkek ligleri</h3><p data-en="Start your career in the Sultanlar League or the Efeler League, or any of the other 11 leagues.">Kariyerine Sultanlar Ligi'nde, Efeler Ligi'nde ya da diğer 11 ligden birinde başla.</p></div>
+    <div class="card"><i><svg viewBox="0 0 24 24"><path d="M4 4h16v6a8 8 0 0 1-16 0zM9 21h6M12 14v7"/></svg></i><h3 data-en="Trophy museum">Kupa müzesi</h3><p data-en="Every league and Champions League trophy you win is on display.">Kazandığın lig ve Şampiyonlar Ligi kupaları sergide.</p></div>
+    <div class="card"><i><svg viewBox="0 0 24 24"><path d="M12 3v18M17 7H9.500a2.500 2.500 0 0 0 0 5h5a2.500 2.500 0 0 1 0 5H7"/></svg></i><h3 data-en="Name packs">İsim paketleri</h3><p data-en="Play with fictional names, download a ready-made name pack or import your own.">Kurgusal isimlerle oyna, hazır isim paketini indir ya da kendi paketini içe aktar.</p></div>
+    <div class="card"><i><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.300M20 12a8 8 0 0 1-14 5.300M18 3v4h-4M6 21v-4h4"/></svg></i><h3 data-en="One-tap rotation">Tek dokunuşla rotasyon</h3><p data-en="Tired starter? A more motivated player from the bench takes their place.">Yorgun oyuncunun yerine aynı mevkideki daha dinç oyuncu girer.</p></div>
+    <div class="card"><i><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2.500"/><path d="M10 18h4"/></svg></i><h3 data-en="Saved on your device">Cihazında saklanır</h3><p data-en="Your progress is stored on your device. No sign-up needed to start playing.">Kayıtların cihazında tutulur. Oynamaya başlamak için hesap açmana gerek yok.</p></div>
+  </div>
+</div></section>
+
+<section id="ekranlar" class="bg2"><div class="wrap">
+  <p class="eyebrow" data-en="Screenshots">Ekran görüntüleri</p>
+  <h2 data-en="See the game">Oyuna bir göz at</h2>
+</div>
+<div class="gal">
+  <figure><img src="/img/ss1.webp" width="540" height="960" loading="lazy" alt="Kadınlar ve erkekler arasında seçim ekranı" data-en-alt="Choose between women's and men's careers"></figure>
+  <figure><img src="/img/ss2.webp" width="540" height="960" loading="lazy" alt="Sultanlar Ligi ve Efeler Ligi takım seçimi" data-en-alt="Team selection in the Sultanlar and Efeler leagues"></figure>
+  <figure><img src="/img/ss3.webp" width="540" height="960" loading="lazy" alt="Sayı sayı canlı maç" data-en-alt="Live point-by-point match"></figure>
+  <figure><img src="/img/ss4.webp" width="540" height="960" loading="lazy" alt="Puan durumu" data-en-alt="League standings"></figure>
+  <figure><img src="/img/ss5.webp" width="540" height="960" loading="lazy" alt="Şampiyonlar Ligi grupları" data-en-alt="Champions League groups"></figure>
+  <figure><img src="/img/ss6.webp" width="540" height="960" loading="lazy" alt="Final Four" data-en-alt="Final Four"></figure>
+  <figure><img src="/img/ss7.webp" width="540" height="960" loading="lazy" alt="Transfer pazarı" data-en-alt="Transfer market"></figure>
+  <figure><img src="/img/ss8.webp" width="540" height="960" loading="lazy" alt="Rotasyon ekranı" data-en-alt="Rotation screen"></figure>
+</div></section>
+
+<section id="ligler"><div class="wrap">
+  <p class="eyebrow" data-en="Leagues">Ligler</p>
+  <h2 data-en="13 leagues, two sides">13 lig, iki taraf</h2>
+  <p class="lead" data-en="Choose a women's or men's career and pick your club.">Kadınlar ya da erkekler kariyerini seç, kulübünü seç.</p>
+  <div class="cols">
+    <div class="lg"><h3><span class="tag" data-en="WOMEN">KADINLAR</span> 6 <span data-en="leagues">lig</span></h3>
+      <div class="chips"><span class="hl">Sultanlar Ligi</span><span data-en="Italy">İtalya</span><span data-en="Poland">Polonya</span><span data-en="Brazil">Brezilya</span><span data-en="USA">ABD</span><span data-en="Japan">Japonya</span></div></div>
+    <div class="lg"><h3><span class="tag m" data-en="MEN">ERKEKLER</span> 7 <span data-en="leagues">lig</span></h3>
+      <div class="chips"><span class="hl">Efeler Ligi</span><span data-en="Türkiye 1st League">Türkiye 1. Ligi</span><span data-en="Italy">İtalya</span><span data-en="Poland">Polonya</span><span data-en="Russia Super League">Rusya Süper Ligi</span><span data-en="France">Fransa</span><span data-en="Japan SV League">Japonya SV Ligi</span></div></div>
+  </div>
+</div></section>
+
+<section class="bg2"><div class="wrap">
+  <p class="eyebrow" data-en="Get started">Başlangıç</p>
+  <h2 data-en="Your first season in three steps">İlk sezonun üç adımı</h2>
+  <div class="steps">
+    <div class="step"><h3 data-en="Pick your league">Ligini seç</h3><p data-en="Choose women's or men's, then the league and the club you want to manage.">Kadınlar ya da erkekler, ardından yönetmek istediğin lig ve kulübü seç.</p></div>
+    <div class="step"><h3 data-en="Build your six">Altılını kur</h3><p data-en="Set your lineup, sign a player or two and give your youngsters minutes.">Kadronu diz, bir iki transfer yap, gençlere süre ver.</p></div>
+    <div class="step"><h3 data-en="Chase the title">Şampiyonluğu kovala</h3><p data-en="Play the matches live or skip to the result. Climb the table and qualify for Europe.">Maçları canlı oyna ya da sonuca geç. Tabloda yüksel, Avrupa'ya katıl.</p></div>
+  </div>
+</div></section>
+
+<section id="sss"><div class="wrap">
+  <p class="eyebrow" data-en="FAQ">Merak edilenler</p>
+  <h2 data-en="Questions">Sık sorulanlar</h2>
+  <div class="faq">
+    <details><summary data-en="Is it free?">Ücretsiz mi?</summary><p data-en="Yes. The game is free to download and play. It contains ads; rewarded ads are always optional. An optional ad-free membership is also available.">Evet, oyunu indirmek ve oynamak ücretsiz. Oyunda reklamlar var, ödüllü reklamlar tamamen isteğe bağlı. İstersen reklamsız üyelik de alabilirsin.</p></details>
+    <details><summary data-en="Are there banner ads?">Banner reklam var mı?</summary><p data-en="No. The game has no banner ads. You only see interstitial ads in between, and rewarded ads that you choose to watch.">Hayır, oyunda banner reklam yok. Sadece arada geçiş reklamları ve izlemeyi senin seçtiğin ödüllü reklamlar var.</p></details>
+    <details><summary data-en="How does the ad-free membership work?">Reklamsız üyelik nasıl çalışıyor?</summary><p data-en="It is an optional monthly subscription billed through your store account, and you can cancel any time. First-time subscribers on Google Play get a 3-day free trial.">İsteğe bağlı, aylık bir abonelik. Mağaza hesabın üzerinden faturalandırılır ve istediğin zaman iptal edebilirsin. Google Play'de ilk kez üye olanlara 3 gün ücretsiz deneme sunulur.</p></details>
+    <details><summary data-en="Do I need an account?">Hesap açmam gerekiyor mu?</summary><p data-en="No. You can start playing right away, and your progress is saved on your device.">Hayır. Hemen oynamaya başlayabilirsin, kayıtların cihazında saklanır.</p></details>
+    <details><summary data-en="Which platforms and languages?">Hangi platformlarda ve dillerde var?</summary><p data-en="Android (Google Play) and iPhone (App Store). The game is available in Turkish, English, Spanish, Italian, Japanese, Polish, Portuguese and Russian.">Android'de (Google Play) ve iPhone'da (App Store). Oyun Türkçe, İngilizce, İspanyolca, İtalyanca, Japonca, Lehçe, Portekizce ve Rusça olarak oynanabiliyor.</p></details>
+    <details><summary data-en="Women's or men's league?">Kadın mı erkek ligi mi?</summary><p data-en="Both. Pick a women's or men's career when you start. There are 6 women's and 7 men's leagues.">İkisi de var. Başlarken kadınlar ya da erkekler kariyerini seçersin. 6 kadın ve 7 erkek ligi bulunuyor.</p></details>
+    <details><summary data-en="I found a bug or have a suggestion.">Hata buldum ya da önerim var.</summary><p data-en="Write to us at volleyballmanagertr@gmail.com or reach us on X and YouTube.">volleyballmanagertr@gmail.com adresine yazabilir, X ve YouTube'dan da bize ulaşabilirsin.</p></details>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2 data-en="Your club is waiting">Kulübün seni bekliyor</h2>
+  <p class="lead" style="margin-inline:auto" data-en="Free on Android and iPhone.">Android ve iPhone'da ücretsiz.</p>
+  <div class="btns">
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.voleybolmenajer.app" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#0A0F1E" d="M3.6 2.2a1.6 1.6 0 0 0-.6 1.3v17c0 .5.2.9.6 1.3L13.3 12 3.6 2.2zm10.4 8.5 2.6-2.6L5.8 2l8.2 8.7zm0 2.6L5.8 22l10.8-6.1-2.6-2.6zm3.6-1.3-3 3 3.7-2.1c.7-.4.7-1.1 0-1.5l-3.7-2.1 3 2.7z"/></svg><span><small data-en="GET IT ON">İNDİR</small><b>Google Play</b></span></a>
+    <a class="store" href="https://apps.apple.com/tr/app/volleyball-manager-club-sim/id6844449442" rel="noopener"><svg viewBox="0 0 24 24"><path fill="#0A0F1E" d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.9-3.5.9s-1.800-.9-3-.8c-1.500 0-3 .9-3.800 2.300-1.600 2.800-.4 7 1.200 9.300.8 1.100 1.700 2.400 2.900 2.300 1.200 0 1.600-.8 3-.8s1.800.8 3 .7c1.300 0 2.100-1.100 2.800-2.200.9-1.300 1.200-2.500 1.300-2.600-.1 0-2.500-1-2.500-3.800zM14.200 5.800c.6-.8 1.100-1.800.9-2.800-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-.9 2.700 1 .1 2-.5 2.700-1.300z"/></svg><span><small data-en="Download on the">İndir:</small><b>App Store</b></span></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="brand" href="#top"><img src="/img/icon-256.webp" width="34" height="34" alt="">Voleybol Menajer</a>
+  <p class="copy" style="margin-top:10px">© 2026 Voleybol Menajer · Volleyball Manager: Club Sim</p></div>
+  <div class="fl"><a href="/gizlilik/" data-en="Privacy Policy">Gizlilik Politikası</a><a href="mailto:volleyballmanagertr@gmail.com">volleyballmanagertr@gmail.com</a></div>
+  <div class="soc">
+    <a href="https://x.com/VManagerTR" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.200 2.300h3.300l-7.200 8.300 8.500 11.200h-6.600l-5.200-6.800-6 6.800H1.700l7.700-8.800L1.300 2.300h6.800l4.700 6.200 5.400-6.200zm-1.200 17.500h1.800L7.100 4.100H5.100l11.900 15.700z"/></svg></a>
+    <a href="https://youtube.com/@vbmanagertr" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.200a3 3 0 0 0-2.100-2.100C19 4.600 12 4.600 12 4.600s-7 0-8.900.5A3 3 0 0 0 1 7.200C.5 9.100.5 12 .5 12s0 2.900.5 4.800a3 3 0 0 0 2.100 2.100c1.900.5 8.900.5 8.900.5s7 0 8.900-.5a3 3 0 0 0 2.100-2.100c.5-1.900.5-4.800.5-4.800s0-2.900-.5-4.800zM9.800 15.500v-7l6 3.500-6 3.500z"/></svg></a>
+  </div>
+</div></footer>
+
+<script>
+(function(){
+var d=document,els=d.querySelectorAll('[data-en]'),alts=d.querySelectorAll('[data-en-alt]'),btns=d.querySelectorAll('.lang button');
+els.forEach(function(e){e._tr=e.innerHTML});alts.forEach(function(e){e._tr=e.alt});
+var meta={tr:["Voleybol Menajer: Kulüp Simülasyonu | Volleyball Manager: Club Sim"],en:["Volleyball Manager: Club Sim | Voleybol Menajer"]};
+function set(l){
+  d.documentElement.lang=l;
+  els.forEach(function(e){e.innerHTML=l==='en'?e.getAttribute('data-en'):e._tr});
+  alts.forEach(function(e){e.alt=l==='en'?e.getAttribute('data-en-alt'):e._tr});
+  btns.forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});
+  d.title=meta[l][0];
+  try{localStorage.setItem('vm_lang',l)}catch(x){}
+}
+btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l)})});
+try{if(localStorage.getItem('vm_lang')==='en')set('en')}catch(x){}
+})();
+</script>
 </body>
 </html>
